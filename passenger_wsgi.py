@@ -1,0 +1,1 @@
+from KEMACH.wsgi import application
